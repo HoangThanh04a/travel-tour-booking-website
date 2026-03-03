@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="56" height="40" rx="12" fill="url(#aiGradient)"/>
+  <path d="M24 48 L18 58 C17 59.5 18.2 61 20 61 H44 C45.8 61 47 59.5 46 58 L40 48" fill="url(#aiGradient)"/>
+  <circle cx="22" cy="28" r="6" fill="#ffffff" opacity="0.9"/>
+  <circle cx="42" cy="28" r="6" fill="#ffffff" opacity="0.9"/>
+  <circle cx="22" cy="28" r="3" fill="#1f2937"/>
+  <circle cx="42" cy="28" r="3" fill="#1f2937"/>
+  <path d="M24 36 C28 40 36 40 40 36" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 20 H48" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M16 24 H28" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M36 24 H48" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+</svg>
+

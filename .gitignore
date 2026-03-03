@@ -1,0 +1,51 @@
+# TripAI .gitignore
+
+# Config files with sensitive data
+app/config/config.local.php
+
+# Upload directories
+public/images/destinations/*
+public/images/tours/*
+public/images/hotels/*
+public/images/users/*
+!public/images/destinations/.gitkeep
+!public/images/tours/.gitkeep
+!public/images/hotels/.gitkeep
+!public/images/users/.gitkeep
+
+# Cache
+cache/*
+!cache/.gitkeep
+
+# Logs
+logs/*
+*.log
+!logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+composer.lock
+
+# NPM
+/node_modules/
+package-lock.json
+yarn.lock
+
+# Environment
+.env
+.env.local
+
+# System files
+*.swp
+*.swo
+*~
+.tmp
+

@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Ngăn chặn truy cập trực tiếp vào thư mục
+Options -Indexes
+
+# Chuyển hướng tất cả request về index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
